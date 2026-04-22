@@ -19,7 +19,7 @@ require 'header.php';
         <div class="hero-actions">
             <a href="index.php" class="btn btn-or btn-lg">Voir la boutique</a>
             <?php if (!isset($_SESSION['user_id'])): ?>
-                <a href="inscription.php" class="btn btn-lg" style="background:#fff;color:#000;border:2px solid #fff;">
+                <a href="inscription.php" class="btn btn-lg btn-contour">
                     Créer un compte
                 </a>
             <?php endif; ?>
@@ -58,7 +58,7 @@ require 'header.php';
     <div class="container">
         <div class="section-titre">Commencez maintenant</div>
         <p class="section-sous">Explorez notre catalogue, filtrez par catégorie et consultez les détails de chaque produit.</p>
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <div class="inline-actions">
             <a href="index.php" class="btn btn-or">Parcourir la boutique</a>
             <a href="a-propos.php" class="btn btn-contour">En savoir plus</a>
         </div>

@@ -40,9 +40,9 @@ $page_titre = "Créer un compte — EliteTech";
 require 'header.php';
 ?>
 
-<div style="display:flex; align-items:center; justify-content:center; padding:56px 20px; flex:1; background:var(--fond);">
+<div class="auth-page-wrapper">
 
-    <div style="width:100%; max-width:420px;">
+    <div class="auth-box">
 
         <h1 class="auth-titre">Créer un compte</h1>
         <p class="auth-sous">Rejoignez la boutique EliteTech gratuitement</p>
@@ -95,9 +95,9 @@ require 'header.php';
                     >
                 </div>
 
-                <button type="submit" class="btn-submit">
+                 <button type="submit" class="btn btn-or btn-full">
                      Créer mon compte
-                </button>
+                 </button>
 
             </form>
 
@@ -107,10 +107,8 @@ require 'header.php';
 
         </div>
 
-        <p style="text-align:center; margin-top:18px; font-size:13px; color:var(--gris3);">
-            <a href="accueil.php" style="color:var(--gris3);">
-                 Retour à l'accueil
-            </a>
+        <p class="auth-footer-note">
+            <a href="accueil.php" class="muted-link">Retour à l'accueil</a>
         </p>
 
     </div>

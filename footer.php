@@ -1,9 +1,7 @@
 </main>
 
 <footer class="site-footer">
-
-    <div class="footer-inner">
-
+    <div class="footer-inner container">
         <div class="footer-brand">
             <span class="footer-logo-txt">Elite<span>Tech</span></span>
             <p class="footer-tagline">
@@ -29,15 +27,14 @@
         </div>
 
         <div>
-            <span class="footer-col-titre">Nous trouver</span>
+            <span class="footer-col-titre">Contact</span>
             <ul class="footer-contact">
-                <li> Lomé, Togo</li>
-                <li> +228 92 96 05 63</li>
-                <li> contact@elitetech.tg</li>
-                <li> Lun – Sam, 8h à 18h</li>
+                <li><i class="fas fa-map-marker-alt"></i> Lomé, Togo</li>
+                <li><i class="fas fa-phone"></i> +228 92 96 05 63</li>
+                <li><i class="fas fa-envelope"></i> contact@elitetech.tg</li>
+                <li><i class="fas fa-clock"></i> Lun – Sam, 8h à 18h</li>
             </ul>
         </div>
-
     </div>
 
     <div class="footer-bas">

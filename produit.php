@@ -67,7 +67,7 @@ $page_titre = htmlspecialchars($produit['name']) . " — EliteTech";
 require 'header.php';
 ?>
 
-<div class="container" style="padding-top:28px; padding-bottom:52px;">
+<div class="container section">
 
     <!-- Breadcrumb -->
     <div class="breadcrumb">
@@ -172,15 +172,14 @@ require 'header.php';
 
                 <!-- Ajouter -->
                 <div class="admin-stock-ligne">
-                    <form method="POST" style="display:flex;gap:6px;align-items:center;">
+                    <form method="POST" class="inline-form">
                         <input type="hidden" name="action" value="ajouter_stock">
                         <input type="number" name="ajout" value="1" min="1">
                         <button type="submit" class="btn btn-or btn-sm">
                              Ajouter
                         </button>
                     </form>
-
-                    <form method="POST" style="display:flex;gap:6px;align-items:center;">
+                    <form method="POST" class="inline-form">
                         <input type="hidden" name="action" value="retirer_stock">
                         <input type="number" name="retrait" value="1" min="1">
                         <button type="submit" class="btn btn-contour btn-sm">
@@ -190,15 +189,15 @@ require 'header.php';
                 </div>
 
                 <!-- Définir -->
-                <form method="POST" class="admin-stock-ligne" style="margin-bottom:14px;">
+                <form method="POST" class="admin-stock-ligne mb-24">
                     <input type="hidden" name="action" value="modifier_stock">
-                    <input type="number" name="stock_quantity" value="<?= (int)$produit['stock_quantity'] ?>" min="0" style="width:90px;">
+                    <input type="number" name="stock_quantity" value="<?= (int)$produit['stock_quantity'] ?>" min="0" class="inline-input">
                     <button type="submit" class="btn btn-noir btn-sm">
                          Définir le stock
                     </button>
                 </form>
 
-                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                 <div class="inline-actions">
                     <a href="admin.php?modifier=<?= $id ?>" class="btn btn-contour btn-sm">
                          Modifier ce produit
                     </a>
@@ -217,7 +216,7 @@ require 'header.php';
 
     <!-- Produits similaires -->
     <?php if (!empty($similaires)): ?>
-    <div style="margin-top:48px;">
+    <div class="mt-24">
         <div class="section-titre">Produits similaires</div>
         <p class="section-sous">Dans la même catégorie</p>
         <div class="grille">
@@ -237,14 +236,14 @@ require 'header.php';
                         <p class="carte-marque"><?= htmlspecialchars($p['brand']) ?></p>
                     <?php endif; ?>
                     <h3 class="carte-nom">
-                        <a href="produit.php?id=<?= $p['id'] ?>" style="color:inherit;">
+                        <a href="produit.php?id=<?= $p['id'] ?>" class="link-reset">
                             <?= htmlspecialchars($p['name']) ?>
                         </a>
                     </h3>
                     <div class="carte-pied">
                         <span class="carte-prix"><?= number_format($p['price'], 0, '', ' ') ?> F</span>
                     </div>
-                    <a href="produit.php?id=<?= $p['id'] ?>" class="btn btn-noir btn-sm btn-full" style="margin-top:10px;">Voir</a>
+                    <a href="produit.php?id=<?= $p['id'] ?>" class="btn btn-noir btn-sm btn-full mt-12">Voir</a>
                 </div>
             </div>
             <?php endforeach; ?>

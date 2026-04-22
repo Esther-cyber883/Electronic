@@ -180,45 +180,40 @@ try {
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-<div style="max-width:640px;margin:60px auto;padding:0 20px;">
+<div class="setup-wrapper">
 
-    <h1 style="font-size:30px;border-left:4px solid var(--or);padding-left:14px;margin-bottom:8px;">
-        Installation — EliteTech
-    </h1>
-    <p style="font-family:Arial;font-size:14px;color:var(--gris3);margin-bottom:32px;padding-left:18px;">
-        Configuration de la base de données
-    </p>
+    <h1 class="admin-title">Installation — EliteTech</h1>
+    <p class="muted mb-24">Configuration de la base de données</p>
 
     <?php foreach ($etapes as [$type, $texte]): ?>
-        <div class="alerte alerte-<?= $type === 'ok' ? 'ok' : ($type === 'err' ? 'err' : 'info') ?>"
-             style="margin-bottom:10px;">
+        <div class="alerte alerte-<?= $type === 'ok' ? 'ok' : ($type === 'err' ? 'err' : 'info') ?> alert-margin">
             <i class="fa fa-<?= $type === 'ok' ? 'check' : ($type === 'err' ? 'times' : 'info') ?>-circle"></i>
             <?= $texte ?>
         </div>
     <?php endforeach; ?>
 
     <?php if ($succes ?? false): ?>
-        <div style="margin-top:32px;background:var(--blanc);border:2px solid var(--or);padding:28px;">
-            <h2 style="font-size:20px;margin-bottom:16px;">Installation réussie !</h2>
+        <div class="card-panel card-panel--accent">
+            <h2 class="h2-md">Installation réussie !</h2>
 
-            <table style="font-family:Arial;font-size:14px;width:100%;border-collapse:collapse;">
+            <table class="data-table">
                 <tr>
-                    <td style="padding:8px 0;color:var(--gris3);border-bottom:1px solid var(--gris2);">URL du site</td>
-                    <td style="padding:8px 0;font-weight:bold;border-bottom:1px solid var(--gris2);">
-                        <a href="login.php" style="color:var(--or);">http://localhost/elitetech/login.php</a>
+                    <td class="table-td table-td--muted">URL du site</td>
+                    <td class="table-td table-td--bold">
+                        <a href="login.php" class="link-or">http://localhost/elitetech/login.php</a>
                     </td>
                 </tr>
                 <tr>
-                    <td style="padding:8px 0;color:var(--gris3);border-bottom:1px solid var(--gris2);">Identifiant admin</td>
-                    <td style="padding:8px 0;font-weight:bold;border-bottom:1px solid var(--gris2);">admin</td>
+                    <td class="table-td table-td--muted">Identifiant admin</td>
+                    <td class="table-td table-td--bold">admin</td>
                 </tr>
                 <tr>
-                    <td style="padding:8px 0;color:var(--gris3);">Mot de passe admin</td>
-                    <td style="padding:8px 0;font-weight:bold;color:var(--rouge);">admin123 ← CHANGEZ-LE !</td>
+                    <td class="table-td table-td--muted">Mot de passe admin</td>
+                    <td class="table-td table-td--danger">admin123 ← CHANGEZ-LE !</td>
                 </tr>
             </table>
 
-            <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+            <div class="mt-24 inline-actions">
                 <a href="login.php" class="btn btn-or">
                     <i class="fa fa-sign-in-alt"></i> Aller sur le site
                 </a>
@@ -227,8 +222,8 @@ try {
                 </a>
             </div>
 
-            <div style="margin-top:24px;padding:16px;background:#fce4e4;border:1px solid var(--rouge);font-family:Arial;font-size:13px;">
-                <i class="fa fa-exclamation-triangle" style="color:var(--rouge);"></i>
+            <div class="warning-box">
+                <i class="fa fa-exclamation-triangle icon-or"></i>
                 <strong>Important :</strong> Supprimez ou renommez le fichier <strong>setup.php</strong> après l'installation pour la sécurité.
             </div>
         </div>

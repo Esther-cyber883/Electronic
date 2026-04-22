@@ -97,7 +97,7 @@ require 'header.php';
         <div class="vide">
             <i class="fa fa-search"></i>
             <p class="vide-titre">Aucun produit trouvé</p>
-            <p class="vide-texte">Essayez un autre terme ou <a href="index.php" style="color:var(--or);">voir tout</a>.</p>
+              <p class="vide-texte">Essayez un autre terme ou <a href="index.php" class="link-or">voir tout</a>.</p>
         </div>
     <?php else: ?>
         <div class="grille">
@@ -121,7 +121,7 @@ require 'header.php';
                     <?php endif; ?>
 
                     <h3 class="carte-nom">
-                        <a href="produit.php?id=<?= $p['id'] ?>" style="color:inherit;">
+                        <a href="produit.php?id=<?= $p['id'] ?>" class="link-reset">
                             <?= htmlspecialchars($p['name']) ?>
                         </a>
                     </h3>
@@ -138,8 +138,7 @@ require 'header.php';
                     </div>
 
                     <a href="produit.php?id=<?= $p['id'] ?>"
-                       class="btn btn-noir btn-sm btn-full"
-                       style="margin-top:12px;">
+                       class="btn btn-noir btn-sm btn-full mt-12">
                         Voir le produit
                     </a>
                 </div>
@@ -149,7 +148,7 @@ require 'header.php';
 
         <!-- Pagination -->
         <?php if ($pages_total > 1): ?>
-        <div style="display:flex;justify-content:center;gap:8px;margin-top:48px;flex-wrap:wrap;align-items:center;">
+        <div class="pagination">
             <?php if ($page > 1): ?>
                 <a href="index.php?page=1<?= $categorie ? '&categorie=' . $categorie : '' ?><?= $recherche ? '&q=' . urlencode($recherche) : '' ?>"
                    class="btn btn-contour btn-sm" title="Première page">
@@ -161,7 +160,7 @@ require 'header.php';
                 </a>
             <?php endif; ?>
 
-            <span style="color:var(--noir);font-weight:bold;font-size:14px;padding:0 12px;">
+            <span class="pagination-info">
                 <?= $page ?> / <?= $pages_total ?>
             </span>
 
